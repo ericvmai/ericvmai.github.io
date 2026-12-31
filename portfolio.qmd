@@ -1,5 +1,12 @@
 ---
 title: "Portfolio"
+description-meta: "Housing research and data projects by Eric Mai, including the Virginia Zoning Atlas, the HB854 statewide housing study and interactive dashboards."
+open-graph:
+  description: "Housing research and data projects by Eric Mai, including the Virginia Zoning Atlas, the HB854 statewide housing study and interactive dashboards."
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Housing research and data projects by Eric Mai, including the Virginia Zoning Atlas, the HB854 statewide housing study and interactive dashboards."
+  image: /resources/social-card.jpg
 ---
 
 Welcome to my portfolio! Here you'll find a selection of my projects and work.
@@ -8,7 +15,7 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 ### Virginia Zoning Atlas (2025)
 
-![](resources/zoningatlas.png){width="500"}
+![](resources/zoningatlas.png){width="500" fig-alt="Virginia Zoning Atlas title graphic"}
 
 **Description:** An interactive web map that compiles and analyzes local zoning ordinances in Virginia. Beginning as an independent web application focusing on the three major metropolitan regions of Virginia, the Virginia Zoning Atlas was later incorporated into the larger National Zoning Atlas project.
 
@@ -18,7 +25,7 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 -   Founded and led the development of the initial iteration of the Virginia Zoning Atlas
 
--   Secured over \$5 million in grant funding to complete the full Virginia Zoning Atlas
+-   Secured \$1 million in grant funding to complete the full Virginia Zoning Atlas
 
 -   Presented at multiple conferences and events in support of the atlas project
 
@@ -28,7 +35,7 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 ### Middle Income Housing Programs: A National Scan (2025)
 
-![](resources/middle.png){width="400"}
+![](resources/middle.png){width="400" fig-alt="Cover of Middle-Income Housing Programs: A National Scan"}
 
 **Description:** Virginia Housing contracted with HousingForward Virginia to conduct a national scan of state-funded programs and initiatives serving households earning 80% to 120% area median income. This research provided Virginia Housing with valuable insights into state-level initiatives and high-production regions, informing future policy decisions and program implementations.
 
@@ -40,13 +47,11 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 -   Programs ranged from homebuyer assistance, developer financing, and even public enterprises
 
-**Links:** Report \| Spreadsheet
-
 ------------------------------------------------------------------------
 
 ### Faith-Owned Property Ownership in Virginia (2024)
 
-![](resources/yigby.png){width="500"}
+![](resources/yigby.png){width="500" fig-alt="Cover of Faith-Based Property Ownership in Virginia"}
 
 **Description:** The Virginia Center for Interfaith Public Policy commissioned Housing Forward Virginia to conduct a study quantifying the of land owned by faith-based organizations in Virginia. The report sought to support VICPP's advocacy for Senate Bill 233, which aimed to grant religious organizations certain powers to overcome local zoning barriers for affordable housing development on their own land.
 
@@ -60,13 +65,13 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 -   Identified zoning as a major barrier to housing development on a majority of faith-owned parcels in Northern Virginia
 
-**Links:** [Report](chrome-extension://efaidhttps://virginiainterfaithcenter.org/wp-content/uploads/2024/12/Faith-Based-Property-Ownership-Full-Report-UPDATE.pdf) \| Presentation \| APA Presentation
+**Links:** [Report](https://housingforwardva.github.io/yigby/)
 
 ------------------------------------------------------------------------
 
 ### House Bill 854 Statewide Housing Study (2022)
 
-![](resources/hb854-cover.png){fig-align="left" width="500"}
+![](resources/hb854-cover.png){fig-align="left" width="500" fig-alt="HB854 Statewide Housing Study cover"}
 
 **Description:** A report commissioned by the Virginia General Assembly to investigate housing needs across the Commonwealth and makes recommendations to state housing agencies, the General Assembly, and Governor’s Office for improving housing affordability and opportunity for all Virginians.
 
@@ -86,7 +91,7 @@ Welcome to my portfolio! Here you'll find a selection of my projects and work.
 
 ### HousingX 2022
 
-![](resources/housingx.png){width="500"}
+![](resources/housingx.png){width="500" fig-alt="HousingX 2022 conference graphic, May 24 to 25 in Newport News"}
 
 **Description:** HousingX is an unconventional conference held by HousingForward Virginia that brings housing innovators within Virginia and across the nation together to explore new and emerging ideas to solve our housing crisis. The second HousingX conference was held in May 2022 in Newport News and brought over 200 individuals together.
 

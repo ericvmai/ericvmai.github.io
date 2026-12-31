@@ -1,8 +1,20 @@
+---
+pagetitle: "Housing Policy and Research in Richmond, VA"
+description: "Eric Mai is Vice President of Government Relations at Better Housing Coalition in Richmond, Virginia, working on affordable housing policy, zoning and data."
+include-in-header: _person.html
+open-graph:
+  description: "Eric Mai is Vice President of Government Relations at Better Housing Coalition in Richmond, Virginia, working on affordable housing policy, zoning and data."
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Eric Mai is Vice President of Government Relations at Better Housing Coalition in Richmond, Virginia, working on affordable housing policy, zoning and data."
+  image: /resources/social-card.jpg
+---
+
 <div class="hero-profile-section">
 <div class="profile-container">
 <div class="profile-image-col">
 
-![Eric Mai](resources/eric.jpg){.profile-image}
+![Eric Mai](resources/eric.jpg){.profile-image fig-alt="Portrait of Eric Mai"}
 
 </div>
 <div class="profile-content-col">

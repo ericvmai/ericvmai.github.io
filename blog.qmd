@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+description-meta: "Eric Mai's writing on housing policy and data."
 listing:
   contents: "posts"
   sort: "date desc"
@@ -9,6 +10,12 @@ listing:
   filter-ui: false
 page-layout: full
 title-block-banner: true
+open-graph:
+  description: "Eric Mai's writing on housing policy and data."
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Eric Mai's writing on housing policy and data."
+  image: /resources/social-card.jpg
 ---
 
 Welcome to my blog! Here I share thoughts on policy, data analysis, and other topics that interest me.

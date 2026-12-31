@@ -1,5 +1,12 @@
 ---
 title: "Get in Touch"
+description-meta: "Contact Eric Mai through LinkedIn, GitHub or the contact form."
+open-graph:
+  description: "Contact Eric Mai through LinkedIn, GitHub or the contact form."
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Contact Eric Mai through LinkedIn, GitHub or the contact form."
+  image: /resources/social-card.jpg
 ---
 
 I'd love to hear from you! Feel free to reach out through any of the following channels or use the contact form.

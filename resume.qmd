@@ -1,5 +1,12 @@
 ---
 title: "Resume"
+description-meta: "Eric Mai's experience in government relations, housing policy, nonprofit leadership and research, plus education and board service."
+open-graph:
+  description: "Eric Mai's experience in government relations, housing policy, nonprofit leadership and research, plus education and board service."
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Eric Mai's experience in government relations, housing policy, nonprofit leadership and research, plus education and board service."
+  image: /resources/social-card.jpg
 ---
 
 ## Professional Summary

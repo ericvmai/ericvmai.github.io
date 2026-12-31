@@ -4,6 +4,12 @@ author: "Eric Mai"
 date: "2026-05-28"
 categories: [data]
 description: "Turning what you do into data"
+open-graph:
+  description: "Turning what you do into data"
+  image: /resources/social-card.jpg
+twitter-card:
+  description: "Turning what you do into data"
+  image: /resources/social-card.jpg
 ---
 
 In my experience, I have seen so many organizations that misunderstand data and how to connect that data to their goals and mission. The below is an adaption of a brief guide that I wrote for staff at the City of Richmond.

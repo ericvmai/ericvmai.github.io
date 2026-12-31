@@ -1,3 +1,6 @@
 /.quarto/
 .Rproj.user
 !docs/CNAME
+
+CLAUDE.md
+_SITE_AUDIT.md
